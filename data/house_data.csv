@@ -1,0 +1,16 @@
+Area,Bedrooms,Bathrooms,Age,Location,Parking,Price
+1200,2,2,5,Kolkata,1,4500000
+1500,3,2,8,Kolkata,1,5500000
+1800,3,3,4,Bangalore,1,7500000
+2400,4,3,6,Bangalore,2,11000000
+3000,5,4,3,Mumbai,2,18000000
+1000,2,1,10,Kolkata,0,3500000
+2000,3,2,7,Hyderabad,1,8000000
+2500,4,3,5,Hyderabad,2,10500000
+3200,5,4,2,Mumbai,2,20000000
+900,1,1,12,Kolkata,0,2800000
+1600,3,2,6,Hyderabad,1,6500000
+2800,4,4,4,Bangalore,2,13500000
+3500,5,5,2,Mumbai,3,25000000
+1400,2,2,9,Kolkata,1,5200000
+2200,3,3,5,Bangalore,2,9800000
